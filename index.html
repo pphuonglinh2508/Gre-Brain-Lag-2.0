@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRE Brain Lag</title>
+<meta name="description" content="A GRE vocabulary website with 1,878 words, English and Vietnamese meanings, and original comic panels. Learners run short study sessions with flashcards, spaced review and GRE-style questions, then see their recall on a progress page. A case study page shows the real study data behind the design. Yellow, blue and navy comic look.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="ht" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="#24224A" opacity=".35"/></pattern></defs></svg>
+<header>
+  <a class="brand" href="#today"><span>GRE</span> Brain Lag<small>For distracted brains, by a distracted brai…</small></a>
+  <nav aria-label="Main">
+    <a href="#today"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Today</a>
+    <a href="#study"><svg viewBox="0 0 24 24"><path d="M4 5h7a1 1 0 011 1v14a2 2 0 00-2-2H4zM20 5h-7a1 1 0 00-1 1v14a2 2 0 012-2h6z"/></svg>Study</a>
+    <a href="#practice"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Practice</a>
+    <a href="#progress"><svg viewBox="0 0 24 24"><path d="M5 20v-7M12 20V5M19 20v-11"/></svg>Progress</a>
+  </nav>
+  <a class="case" href="#case-study">Case study</a>
+</header>
+<main id="main" tabindex="-1"><p class="wrap loading" role="status">Loading 1,878 words…</p></main>
+<footer><div class="wrap"><p><b>GRE Brain Lag</b>, made by Linh Phạm. For distracted brains, by a distracted brai…</p>
+<p><b>Vocabulary credits:</b> the core sets use the word list by <a href="https://www.gregmat.com">GregMAT</a>. The A to Z list is by <a href="https://greverbalcourse.teachable.com/courses/555964">Vince Kotchian</a>, whose GRE Vocab Cartoons are worth a look. Thank you both.</p>
+<p>This site is not affiliated with GregMAT, Vince Kotchian or ETS, which owns the GRE name. No one else can see your progress.</p></div></footer>
+<div id="focus" role="dialog" aria-modal="true" aria-label="Study session" hidden></div>
+<dialog id="dlg" aria-label="Word details"></dialog>
+<script src="js/memory.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
